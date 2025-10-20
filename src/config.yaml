@@ -1,0 +1,269 @@
+apm_packages:
+  # Samsung Bloatware
+  - id: com.samsung.android.bixby.wakeup
+    action: skip
+  - id: com.samsung.android.app.spage
+    action: skip
+  - id: com.samsung.android.app.routines
+    action: skip
+  - id: com.samsung.android.bixby.service
+    action: skip
+  - id: com.samsung.android.visionintelligence
+    action: skip
+  - id: com.samsung.android.bixby.agent
+    action: skip
+  - id: com.samsung.android.mateagent
+    action: skip
+  - id: com.samsung.android.samsungpassautofill
+    action: skip
+  - id: com.samsung.android.authfw
+    action: skip
+  - id: com.samsung.android.samsungpass
+    action: skip
+  - id: com.samsung.android.spayfw
+    action: skip
+  - id: com.samsung.android.email.provider
+    action: skip
+  - id: com.wsomacp
+    action: skip
+  - id: com.samsung.android.mdx 
+    action: skip
+  - id: com.sec.android.service.health
+    action: skip
+  - id: com.samsung.svoice.sync
+    action: skip
+  - id: com.samsung.android.drivelink.stub
+    action: skip
+  - id: com.samsung.android.svoice
+    action: skip
+  - id: com.samsung.android.widgetapp.yahooedge.finance
+    action: skip
+  - id: com.android.dreams.phototable
+    action: skip
+  - id: com.samsung.android.widgetapp.yahooedge.sport
+    action: skip
+  - id: com.samsung.android.spdfnote
+    action: skip
+  - id: com.sec.android.widgetapp.samsungapps
+    action: skip
+  - id: com.samsung.android.email.provider
+    action: skip
+  - id: com.samsung.android.app.ledcoverdream
+    action: skip
+  - id: com.sec.android.cover.ledcover
+    action: skip
+  - id: com.sec.android.app.withtv
+    action: skip
+  - id: com.samsung.android.app.memo
+    action: skip
+  - id: com.sec.spp.push
+    action: skip
+  - id: com.samsung.android.spay
+    action: skip
+  - id: com.samsung.android.voicewakeup
+    action: skip
+  - id: com.samsung.voiceserviceplatform
+    action: skip
+  - id: com.sec.android.sidesync30
+    action: skip
+  - id: com.samsung.android.hmt.vrsvc
+    action: skip
+  - id: com.samsung.android.app.vrsetupwizardstub
+    action: skip
+  - id: com.samsung.android.hmt.vrshell
+    action: skip
+  - id: com.samsung.groupcast
+    action: skip
+  - id: tv.peel.samsung.app
+    action: skip
+  - id: com.sec.yosemite.phone
+    action: skip
+  - id: com.samsung.android.app.episodes
+    action: skip
+  - id: com.samsung.android.app.storyalbumwidget
+    action: skip
+  - id: com.samsung.android.tripwidget
+    action: skip
+  - id: com.samsung.android.service.travel
+    action: skip
+  - id: com.knox.vpn.proxyhandler
+    action: skip
+  - id: com.sec.kidsplat.installer
+    action: skip
+  - id: com.sec.android.widgetapp.diotek.smemo
+    action: skip
+  - id: com.sec.android.provider.snote
+    action: skip
+  - id: com.sec.android.app.translator
+    action: skip
+  - id: com.vlingo.midas
+    action: skip
+  - id: com.sec.readershub
+    action: skip
+  - id: com.sec.android.app.gamehub
+    action: skip
+  - id: com.sec.everglades.update
+    action: skip
+  - id: com.sec.everglades
+    action: skip
+  - id: com.tripadvisor.tripadvisor
+    action: skip
+  - id: com.android.email
+    action: skip
+  - id: com.sec.android.app.ocr
+    action: skip
+  - id: com.samsung.android.authfw
+    action: skip
+  - id: com.samsung.knox.keychain
+    action: skip
+  - id: com.samsung.SMT
+    action: skip
+  - id: com.samsung.android.knox.attestation
+    action: skip
+  - id: com.samsung.android.bbc.bbcagent
+    action: skip
+  - id: com.samsung.android.allshare.service.fileshare
+    action: skip
+  - id: com.samsung.android.beaconmanager
+    action: skip
+  - id: com.samsung.android.game.gamehome
+    action: skip
+  - id: com.enhance.gameservice
+    action: skip
+  - id: com.samsung.android.game.gametools
+    action: skip
+  - id: com.samsung.android.game.gos
+    action: skip
+  - id: com.samsung.android.gametuner.thin
+    action: skip
+  - id: com.samsung.android.hmt.vrsvc
+    action: skip
+  - id: com.samsung.android.app.vrsetupwizardstub
+    action: skip
+  - id: com.samsung.android.hmt.vrshell
+    action: skip
+  - id: com.google.vr.vrcore
+    action: skip
+  - id: com.samsung.android.service.peoplestripe
+    action: skip
+  - id: com.samsung.android.aremoji
+    action: skip
+  - id: flipboard.boxer.app
+    action: skip
+  - id: com.samsung.android.wellbeing
+    action: skip
+  - id: com.samsung.android.da.daagent
+    action: skip
+  - id: com.samsung.android.service.livedrawing
+    action: skip
+  - id: com.sec.android.mimage.avatarstickers
+    action: skip
+  - id: com.samsung.android.app.appsedge
+    action: skip
+  - id: com.samsung.android.ardrawing
+    action: skip
+  - id: com.samsung.android.arzone
+    action: skip
+  - id: com.samsung.android.app.clipboardedge
+    action: skip
+  - id: com.samsung.android.app.cocktailbarservice
+    action: skip
+  - id: com.samsung.android.app.simplesharing
+    action: skip
+  - id: com.samsung.android.app.ledbackcover
+    action: skip
+  - id: com.samsung.android.app.sharelive
+    action: skip
+  - id: com.samsung.android.aware.service
+    action: skip
+  - id: com.samsung.android.app.taskedge
+    action: skip
+  - id: com.sec.android.app.quicktool
+    action: skip
+  - id: com.samsung.android.app.tips
+    action: skip
+  # Google / Android Bloatware
+  - id: com.google.android.gm
+    action: skip
+  - id: com.google.android.apps.tachyon
+    action: skip
+  - id: com.google.android.music
+    action: skip
+  - id: com.google.android.apps.docs
+    action: skip
+  - id: com.android.chrome
+    action: skip
+  - id: com.google.vr.vrcore
+    action: skip
+  - id: com.google.android.videos
+    action: skip
+  - id: com.google.android.talk
+    action: skip
+  - id: com.google.android.apps.magazines
+    action: skip
+  - id: com.google.android.apps.plus
+    action: skip
+  - id: com.google.android.googlequicksearchbox
+    action: skip
+  - id: com.android.hotwordenrollment.okgoogle
+    action: skip
+  - id: com.android.hotwordenrollment.xgoogle
+    action: skip
+  - id: com.google.android.syncadapters.calendar
+    action: skip
+  - id: com.google.android.syncadapters.contacts
+    action: skip
+  - id: com.google.android.gms.location.history
+    action: skip
+  - id: com.google.android.apps.photos
+    action: skip
+  - id: com.google.android.youtube
+    action: skip
+  - id: com.google.android.apps.maps
+    action: skip
+  - id: com.android.stk2
+    action: skip
+  - id: com.android.exchange
+    action: skip
+  - id: com.android.stk
+    action: skip
+  - id: com.google.ar.core
+    action: skip
+  - id: com.dsi.ant.sample.acquirechannels
+    action: skip
+  - id: com.dsi.ant.service.socket
+    action: skip
+  - id: com.dsi.ant.server
+    action: skip
+  - id: com.dsi.ant.plugins.antplus
+    action: skip
+  - id: com.android.egg
+    action: skip
+  - id: com.sec.android.easyonehand
+    action: skip
+  - id: com.sec.android.easyMover.Agent
+    action: skip
+  - id: com.sec.android.daemonapp
+    action: skip
+  # Microsoft Bloatware
+  - id: com.skype.raider
+    action: skip
+  - id: com.microsoft.office.excel
+    action: skip
+  - id: com.microsoft.office.word
+    action: skip
+  - id: com.microsoft.office.powerpoint
+    action: skip
+  - id: com.microsoft.appmanager
+    action: skip
+  - id: com.microsoft.skydrive
+    action: skip
+  # Facebook
+  - id: com.facebook.katana
+    action: skip
+  - id: com.facebook.system
+    action: skip
+  - id: com.facebook.appmanager
+    action: skip
+  - id: com.facebook.services
+    action: skip
